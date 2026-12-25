@@ -1,0 +1,1042 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//risk-place.ru//Kalendar risk-menedzhera 2027//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Календарь риск-менеджера 2027
+X-WR-CALDESC:Годовой цикл управления рисками 
+ с шаблонами к каждому событию. risk-place.ru
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-kri-01@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-02@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-03@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-04@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-05@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-06@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-07@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-08@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-09@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kri-12@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:KRI\, статус мер и красная зона
+DESCRIPTION:Соберите значения индикаторов за 
+ прошлый месяц и сравните с порогами. Про
+ верьте\, какие меры просрочены. По красн
+ ым рискам обновите паспорта.\n\nУчастник
+ и: владельцы рисков.\nРезультат: свод KRI\, 
+ список просрочек\, обновленные паспорта
+  красных рисков.\n\nПо ссылке таблица KRI в 
+ Excel: https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calend
+ ar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri\n\nДата 
+ ориентировочная\, сдвиньте под график с
+ воей компании.
+URL:https://risk-place.ru/kri-klyuchevye-indikatory/?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=kri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kvartal-01@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Квартальный отчет о рисках правлени
+ ю и план мер
+DESCRIPTION:Покажите изменения за квартал\, ри
+ ски выше аппетита и меры\, которые не вып
+ олнены в срок. По каждому такому риску с
+ формулируйте вопрос для решения.\n\nУчас
+ тники: правление.\nРезультат: отчет\, дол
+ я мер в срок\, решения правления.\n\nПо ссы
+ лке шаблон отчета в Word: https://risk-place.ru/otchet-po
+ -riskam/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&ut
+ m_content=kvartal\n\nДата ориентировочная\, сдвин
+ ьте под график своей компании.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=kvartal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kvartal-04@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Квартальный отчет о рисках правлени
+ ю и план мер
+DESCRIPTION:Покажите изменения за квартал\, ри
+ ски выше аппетита и меры\, которые не вып
+ олнены в срок. По каждому такому риску с
+ формулируйте вопрос для решения.\n\nУчас
+ тники: правление.\nРезультат: отчет\, дол
+ я мер в срок\, решения правления.\n\nПо ссы
+ лке шаблон отчета в Word: https://risk-place.ru/otchet-po
+ -riskam/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&ut
+ m_content=kvartal\n\nДата ориентировочная\, сдвин
+ ьте под график своей компании.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=kvartal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kvartal-07@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Квартальный отчет о рисках правлени
+ ю и план мер
+DESCRIPTION:Покажите изменения за квартал\, ри
+ ски выше аппетита и меры\, которые не вып
+ олнены в срок. По каждому такому риску с
+ формулируйте вопрос для решения.\n\nУчас
+ тники: правление.\nРезультат: отчет\, дол
+ я мер в срок\, решения правления.\n\nПо ссы
+ лке шаблон отчета в Word: https://risk-place.ru/otchet-po
+ -riskam/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&ut
+ m_content=kvartal\n\nДата ориентировочная\, сдвин
+ ьте под график своей компании.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=kvartal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kvartal-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Квартальный отчет о рисках правлени
+ ю и план мер
+DESCRIPTION:Покажите изменения за квартал\, ри
+ ски выше аппетита и меры\, которые не вып
+ олнены в срок. По каждому такому риску с
+ формулируйте вопрос для решения.\n\nУчас
+ тники: правление.\nРезультат: отчет\, дол
+ я мер в срок\, решения правления.\n\nПо ссы
+ лке шаблон отчета в Word: https://risk-place.ru/otchet-po
+ -riskam/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&ut
+ m_content=kvartal\n\nДата ориентировочная\, сдвин
+ ьте под график своей компании.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=kvartal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-komitet-02@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Заседание комитета по рискам
+DESCRIPTION:Материалы направьте за три рабочи
+ х дня. Начните со статуса прошлых поруче
+ ний\, дальше риски выше аппетита.\n\nУчаст
+ ники: правление\, риск-функция.\nРезульта
+ т: протокол: действие\, ответственный\, с
+ рок.\n\nПо ссылке положение о комитете и ф
+ орма протокола: https://risk-place.ru/risk-komitet/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=komitet
+ \n\nДата ориентировочная\, сдвиньте под г
+ рафик своей компании.
+URL:https://risk-place.ru/risk-komitet/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=komitet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-komitet-05@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Заседание комитета по рискам
+DESCRIPTION:Материалы направьте за три рабочи
+ х дня. Начните со статуса прошлых поруче
+ ний\, дальше риски выше аппетита.\n\nУчаст
+ ники: правление\, риск-функция.\nРезульта
+ т: протокол: действие\, ответственный\, с
+ рок.\n\nПо ссылке положение о комитете и ф
+ орма протокола: https://risk-place.ru/risk-komitet/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=komitet
+ \n\nДата ориентировочная\, сдвиньте под г
+ рафик своей компании.
+URL:https://risk-place.ru/risk-komitet/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=komitet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-komitet-08@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Заседание комитета по рискам
+DESCRIPTION:Материалы направьте за три рабочи
+ х дня. Начните со статуса прошлых поруче
+ ний\, дальше риски выше аппетита.\n\nУчаст
+ ники: правление\, риск-функция.\nРезульта
+ т: протокол: действие\, ответственный\, с
+ рок.\n\nПо ссылке положение о комитете и ф
+ орма протокола: https://risk-place.ru/risk-komitet/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=komitet
+ \n\nДата ориентировочная\, сдвиньте под г
+ рафик своей компании.
+URL:https://risk-place.ru/risk-komitet/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=komitet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-komitet-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Заседание комитета по рискам
+DESCRIPTION:Материалы направьте за три рабочи
+ х дня. Начните со статуса прошлых поруче
+ ний\, дальше риски выше аппетита.\n\nУчаст
+ ники: правление\, риск-функция.\nРезульта
+ т: протокол: действие\, ответственный\, с
+ рок.\n\nПо ссылке положение о комитете и ф
+ орма протокола: https://risk-place.ru/risk-komitet/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=komitet
+ \n\nДата ориентировочная\, сдвиньте под г
+ рафик своей компании.
+URL:https://risk-place.ru/risk-komitet/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=komitet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sistema-02@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Годовой отчет об эффективности сист
+ емы
+DESCRIPTION:Сравните план развития системы с 
+ фактом и назовите разрывы\, на которые н
+ ужны деньги или полномочия.\n\nУчастники:
+  совет директоров.\nРезультат: отчет и пл
+ ан развития на год.\n\nПо ссылке самооцен
+ ка зрелости в Excel: https://risk-place.ru/ocenka-zrelosti/?ut
+ m_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=s
+ istema\n\nДата ориентировочная\, сдвиньте по
+ д график своей компании.
+URL:https://risk-place.ru/ocenka-zrelosti/?utm_source=calendar&utm_medium=
+ ics&utm_campaign=kalendar-2027&utm_content=sistema
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-godovoj-03@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Раздел о рисках в годовом отчете ком
+ пании
+DESCRIPTION:Сверьте текст с реестром: ключевы
+ е риски года\, меры\, изменения против пр
+ ошлого отчета.\n\nУчастники: IR\, юристы.\nР
+ езультат: согласованный текст раздела.\n
+ \nПо ссылке разбор отчета по рискам: https://
+ risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium=ics&utm_ca
+ mpaign=kalendar-2027&utm_content=godovoj\n\nДата ориентиров
+ очная\, сдвиньте под график своей компан
+ ии.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=godovoj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-godovoj-04@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Раздел о рисках в годовом отчете ком
+ пании
+DESCRIPTION:Сверьте текст с реестром: ключевы
+ е риски года\, меры\, изменения против пр
+ ошлого отчета.\n\nУчастники: IR\, юристы.\nР
+ езультат: согласованный текст раздела.\n
+ \nПо ссылке разбор отчета по рискам: https://
+ risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium=ics&utm_ca
+ mpaign=kalendar-2027&utm_content=godovoj\n\nДата ориентиров
+ очная\, сдвиньте под график своей компан
+ ии.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=godovoj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sovet-03@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Отчет о рисках совету директоров
+DESCRIPTION:Отчет должен читаться за 20 минут. 
+ Подробности уберите в приложения.\n\nУча
+ стники: совет директоров\, комитет по ау
+ диту.\nРезультат: отчет и вопросы для реш
+ ения.\n\nПо ссылке шаблон отчета в Word: https:/
+ /risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium=ics&utm_c
+ ampaign=kalendar-2027&utm_content=sovet\n\nДата ориентиров
+ очная\, сдвиньте под график своей компан
+ ии.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=sovet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sovet-09@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Отчет о рисках совету директоров
+DESCRIPTION:Отчет должен читаться за 20 минут. 
+ Подробности уберите в приложения.\n\nУча
+ стники: совет директоров\, комитет по ау
+ диту.\nРезультат: отчет и вопросы для реш
+ ения.\n\nПо ссылке шаблон отчета в Word: https:/
+ /risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium=ics&utm_c
+ ampaign=kalendar-2027&utm_content=sovet\n\nДата ориентиров
+ очная\, сдвиньте под график своей компан
+ ии.
+URL:https://risk-place.ru/otchet-po-riskam/?utm_source=calendar&utm_medium
+ =ics&utm_campaign=kalendar-2027&utm_content=sovet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-reestr-03@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Пересмотр реестра рисков и разбор и
+ нцидентов
+DESCRIPTION:Обновите оценки\, закройте неакту
+ альные риски. По каждому инциденту квар
+ тала проверьте\, был ли он в реестре.\n\nУч
+ астники: владельцы рисков.\nРезультат: о
+ бновленный реестр\, выводы по инцидента
+ м.\n\nПо ссылке шаблон реестра в Excel: https://ri
+ sk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_medium=ics&utm
+ _campaign=kalendar-2027&utm_content=reestr\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_m
+ edium=ics&utm_campaign=kalendar-2027&utm_content=reestr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-reestr-06@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Пересмотр реестра рисков и разбор и
+ нцидентов
+DESCRIPTION:Обновите оценки\, закройте неакту
+ альные риски. По каждому инциденту квар
+ тала проверьте\, был ли он в реестре.\n\nУч
+ астники: владельцы рисков.\nРезультат: о
+ бновленный реестр\, выводы по инцидента
+ м.\n\nПо ссылке шаблон реестра в Excel: https://ri
+ sk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_medium=ics&utm
+ _campaign=kalendar-2027&utm_content=reestr\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_m
+ edium=ics&utm_campaign=kalendar-2027&utm_content=reestr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-reestr-09@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Пересмотр реестра рисков и разбор и
+ нцидентов
+DESCRIPTION:Обновите оценки\, закройте неакту
+ альные риски. По каждому инциденту квар
+ тала проверьте\, был ли он в реестре.\n\nУч
+ астники: владельцы рисков.\nРезультат: о
+ бновленный реестр\, выводы по инцидента
+ м.\n\nПо ссылке шаблон реестра в Excel: https://ri
+ sk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_medium=ics&utm
+ _campaign=kalendar-2027&utm_content=reestr\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_m
+ edium=ics&utm_campaign=kalendar-2027&utm_content=reestr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-reestr-12@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Пересмотр реестра рисков и разбор и
+ нцидентов
+DESCRIPTION:Обновите оценки\, закройте неакту
+ альные риски. По каждому инциденту квар
+ тала проверьте\, был ли он в реестре.\n\nУч
+ астники: владельцы рисков.\nРезультат: о
+ бновленный реестр\, выводы по инцидента
+ м.\n\nПо ссылке шаблон реестра в Excel: https://ri
+ sk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_medium=ics&utm
+ _campaign=kalendar-2027&utm_content=reestr\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/reestr-riskov-shablon/?utm_source=calendar&utm_m
+ edium=ics&utm_campaign=kalendar-2027&utm_content=reestr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-obuchenie-03@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Обучение владельцев рисков
+DESCRIPTION:Возьмите риски самих участников: 
+ формулировка\, оценка\, мера\, срок.\n\nУча
+ стники: владельцы рисков.\nРезультат: за
+ писи об обучении.\n\nПо ссылке матрица по
+ лномочий владельца риска: https://risk-place.ru/vla
+ delec-riska/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-202
+ 7&utm_content=obuchenie\n\nДата ориентировочная\, сд
+ виньте под график своей компании.
+URL:https://risk-place.ru/vladelec-riska/?utm_source=calendar&utm_medium=i
+ cs&utm_campaign=kalendar-2027&utm_content=obuchenie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-obuchenie-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Обучение владельцев рисков
+DESCRIPTION:Возьмите риски самих участников: 
+ формулировка\, оценка\, мера\, срок.\n\nУча
+ стники: владельцы рисков.\nРезультат: за
+ писи об обучении.\n\nПо ссылке матрица по
+ лномочий владельца риска: https://risk-place.ru/vla
+ delec-riska/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-202
+ 7&utm_content=obuchenie\n\nДата ориентировочная\, сд
+ виньте под график своей компании.
+URL:https://risk-place.ru/vladelec-riska/?utm_source=calendar&utm_medium=i
+ cs&utm_campaign=kalendar-2027&utm_content=obuchenie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-uchenie-04@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Учение по непрерывности бизнеса
+DESCRIPTION:Выберите один сценарий и проверьт
+ е\, кто принимает решения в первые часы.\n
+ \nУчастники: кризисный штаб.\nРезультат: 
+ протокол учения и список исправлений.\n\n
+ По ссылке порядок учений и календарь пр
+ ограммы BCM: https://bcm.risk-place.ru/ucheniya-po-nepreryvnosti.h
+ tml?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_con
+ tent=uchenie\n\nДата ориентировочная\, сдвиньт
+ е под график своей компании.
+URL:https://bcm.risk-place.ru/ucheniya-po-nepreryvnosti.html?utm_source=ca
+ lendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=uchenie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-uchenie-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Учение по непрерывности бизнеса
+DESCRIPTION:Выберите один сценарий и проверьт
+ е\, кто принимает решения в первые часы.\n
+ \nУчастники: кризисный штаб.\nРезультат: 
+ протокол учения и список исправлений.\n\n
+ По ссылке порядок учений и календарь пр
+ ограммы BCM: https://bcm.risk-place.ru/ucheniya-po-nepreryvnosti.h
+ tml?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_con
+ tent=uchenie\n\nДата ориентировочная\, сдвиньт
+ е под график своей компании.
+URL:https://bcm.risk-place.ru/ucheniya-po-nepreryvnosti.html?utm_source=ca
+ lendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=uchenie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-podrazdeleniya-04@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Риск-сессии в подразделениях
+DESCRIPTION:Одна сессия длится 3-3\,5 часа\, учас
+ тников 8-15. Результат внесите в реестр на
+  той же неделе.\n\nУчастники: подразделен
+ ия.\nРезультат: риски подразделений в ре
+ естре.\n\nПо ссылке комплект ведущего и л
+ ист оценки: https://risk-place.ru/risk-sessiya/?utm_source=calen
+ dar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=podrazdeleniya\
+ n\nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/risk-sessiya/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=podrazdeleniya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-podrazdeleniya-05@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Риск-сессии в подразделениях
+DESCRIPTION:Одна сессия длится 3-3\,5 часа\, учас
+ тников 8-15. Результат внесите в реестр на
+  той же неделе.\n\nУчастники: подразделен
+ ия.\nРезультат: риски подразделений в ре
+ естре.\n\nПо ссылке комплект ведущего и л
+ ист оценки: https://risk-place.ru/risk-sessiya/?utm_source=calen
+ dar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=podrazdeleniya\
+ n\nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/risk-sessiya/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=podrazdeleniya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-podrazdeleniya-06@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Риск-сессии в подразделениях
+DESCRIPTION:Одна сессия длится 3-3\,5 часа\, учас
+ тников 8-15. Результат внесите в реестр на
+  той же неделе.\n\nУчастники: подразделен
+ ия.\nРезультат: риски подразделений в ре
+ естре.\n\nПо ссылке комплект ведущего и л
+ ист оценки: https://risk-place.ru/risk-sessiya/?utm_source=calen
+ dar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=podrazdeleniya\
+ n\nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/risk-sessiya/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=podrazdeleniya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kontroli-05@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Тестирование ключевых контролей
+DESCRIPTION:Проверьте контроли\, на которых де
+ ржатся оценки красных рисков.\n\nУчастни
+ ки: внутренний контроль.\nРезультат: рез
+ ультаты тестов.\n\nПо ссылке матрица риск
+ ов и контролей в Excel: https://risk-place.ru/matrica-riskov
+ -i-kontrolej/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-20
+ 27&utm_content=kontroli\n\nДата ориентировочная\, сд
+ виньте под график своей компании.
+URL:https://risk-place.ru/matrica-riskov-i-kontrolej/?utm_source=calendar&
+ utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kontroli
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kontroli-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Тестирование ключевых контролей
+DESCRIPTION:Проверьте контроли\, на которых де
+ ржатся оценки красных рисков.\n\nУчастни
+ ки: внутренний контроль.\nРезультат: рез
+ ультаты тестов.\n\nПо ссылке матрица риск
+ ов и контролей в Excel: https://risk-place.ru/matrica-riskov
+ -i-kontrolej/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-20
+ 27&utm_content=kontroli\n\nДата ориентировочная\, сд
+ виньте под график своей компании.
+URL:https://risk-place.ru/matrica-riskov-i-kontrolej/?utm_source=calendar&
+ utm_medium=ics&utm_campaign=kalendar-2027&utm_content=kontroli
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-politika-06@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Пересмотр политики и методики
+DESCRIPTION:Соберите вопросы\, которые за год 
+ трактовали по-разному\, и уточните эти п
+ ункты.\n\nУчастники: риск-функция\, юристы
+ .\nРезультат: новая редакция или решение 
+ оставить прежнюю.\n\nПо ссылке образец по
+ ложения в Word: https://risk-place.ru/polozhenie-ob-upravlenii-ri
+ skami/?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_
+ content=politika\n\nДата ориентировочная\, сдвин
+ ьте под график своей компании.
+URL:https://risk-place.ru/polozhenie-ob-upravlenii-riskami/?utm_source=cal
+ endar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=politika
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-audit-08@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Внутренний аудит системы управлени
+ я рисками
+DESCRIPTION:Согласуйте программу и критерии д
+ о начала проверки.\n\nУчастники: внутренн
+ ий аудит.\nРезультат: отчет аудита и реко
+ мендации.\n\nПо ссылке программа аудита в
+  Excel: https://risk-place.ru/audit-sistemy-upravleniya-riskami/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=audit\n
+ \nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/audit-sistemy-upravleniya-riskami/?utm_source=ca
+ lendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=audit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-strategiya-09@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Стратегическая риск-сессия
+DESCRIPTION:Проведите до бюджетного цикла: ме
+ ры по стратегическим рискам должны попа
+ сть в бюджет.\n\nУчастники: правление.\nРе
+ зультат: риски стратегии на 3 года.\n\nПо с
+ сылке комплект ведущего и лист оценки: ht
+ tps://risk-place.ru/risk-sessiya/?utm_source=calendar&utm_medium=ics&utm_
+ campaign=kalendar-2027&utm_content=strategiya\n\nДата ориенти
+ ровочная\, сдвиньте под график своей ком
+ пании.
+URL:https://risk-place.ru/risk-sessiya/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=strategiya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-kultura-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Опрос по риск-культуре
+DESCRIPTION:Опрос анонимный. Сравните ответы 
+ руководителей и исполнителей.\n\nУчастни
+ ки: сотрудники.\nРезультат: результаты и 
+ план.\n\nПо ссылке анкета и расчет в Excel: htt
+ ps://risk-place.ru/risk-kultura/?utm_source=calendar&utm_medium=ics&utm_c
+ ampaign=kalendar-2027&utm_content=kultura\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/risk-kultura/?utm_source=calendar&utm_medium=ics
+ &utm_campaign=kalendar-2027&utm_content=kultura
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-byudzhet-10@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Риски в бюджете и инвестиционной пр
+ ограмме
+DESCRIPTION:Проверьте\, что меры по ключевым р
+ искам имеют строку в бюджете\, а крупные 
+ проекты имеют резерв.\n\nУчастники: финан
+ сы\, инвестиционный комитет.\nРезультат: 
+ резервы на риски в бюджете.\n\nПо ссылке м
+ одель Монте-Карло в Excel: https://risk-place.ru/koliches
+ tvennaya-ocenka-riskov-proekta/?utm_source=calendar&utm_medium=ics&utm_ca
+ mpaign=kalendar-2027&utm_content=byudzhet\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/kolichestvennaya-ocenka-riskov-proekta/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=byudzhe
+ t
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-byudzhet-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:Риски в бюджете и инвестиционной пр
+ ограмме
+DESCRIPTION:Проверьте\, что меры по ключевым р
+ искам имеют строку в бюджете\, а крупные 
+ проекты имеют резерв.\n\nУчастники: финан
+ сы\, инвестиционный комитет.\nРезультат: 
+ резервы на риски в бюджете.\n\nПо ссылке м
+ одель Монте-Карло в Excel: https://risk-place.ru/koliches
+ tvennaya-ocenka-riskov-proekta/?utm_source=calendar&utm_medium=ics&utm_ca
+ mpaign=kalendar-2027&utm_content=byudzhet\n\nДата ориентиро
+ вочная\, сдвиньте под график своей компа
+ нии.
+URL:https://risk-place.ru/kolichestvennaya-ocenka-riskov-proekta/?utm_sour
+ ce=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=byudzhe
+ t
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-strahovanie-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Пересмотр страховой программы
+DESCRIPTION:Сверьте лимиты и исключения полис
+ ов с реестром: какие крупные риски остаю
+ тся без покрытия.\n\nУчастники: финансы\, 
+ юристы.\nРезультат: решение о покрытии.\n\
+ nПо ссылке разбор страхования перерывов
+  в производстве: https://bcm.risk-place.ru/bcm-i-strahovanie
+ .html?utm_source=calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_c
+ ontent=strahovanie\n\nДата ориентировочная\, сдви
+ ньте под график своей компании.
+URL:https://bcm.risk-place.ru/bcm-i-strahovanie.html?utm_source=calendar&u
+ tm_medium=ics&utm_campaign=kalendar-2027&utm_content=strahovanie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-zrelost-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Самооценка зрелости системы
+DESCRIPTION:Пройдите восемь областей вместе с
+  руководителями и выберите два-три разр
+ ыва на следующий год.\n\nУчастники: руков
+ одители линий.\nРезультат: уровень и раз
+ рывы.\n\nПо ссылке самооценка зрелости в E
+ xcel: https://risk-place.ru/ocenka-zrelosti/?utm_source=calendar&utm_medi
+ um=ics&utm_campaign=kalendar-2027&utm_content=zrelost\n\nДата ори
+ ентировочная\, сдвиньте под график свое
+ й компании.
+URL:https://risk-place.ru/ocenka-zrelosti/?utm_source=calendar&utm_medium=
+ ics&utm_campaign=kalendar-2027&utm_content=zrelost
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-appetit-11@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Пересмотр заявления о риск-аппетите
+DESCRIPTION:В ноябре подготовьте проект\, в де
+ кабре вынесите на утверждение вместе с 
+ лимитами.\n\nУчастники: правление\, совет 
+ директоров.\nРезультат: утвержденное за
+ явление.\n\nПо ссылке заявление в Word и лим
+ иты в Excel: https://risk-place.ru/risk-appetit-kak-zadat/?utm_source
+ =calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=appetit\n
+ \nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/risk-appetit-kak-zadat/?utm_source=calendar&utm_
+ medium=ics&utm_campaign=kalendar-2027&utm_content=appetit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-appetit-12@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Пересмотр заявления о риск-аппетите
+DESCRIPTION:В ноябре подготовьте проект\, в де
+ кабре вынесите на утверждение вместе с 
+ лимитами.\n\nУчастники: правление\, совет 
+ директоров.\nРезультат: утвержденное за
+ явление.\n\nПо ссылке заявление в Word и лим
+ иты в Excel: https://risk-place.ru/risk-appetit-kak-zadat/?utm_source
+ =calendar&utm_medium=ics&utm_campaign=kalendar-2027&utm_content=appetit\n
+ \nДата ориентировочная\, сдвиньте под гр
+ афик своей компании.
+URL:https://risk-place.ru/risk-appetit-kak-zadat/?utm_source=calendar&utm_
+ medium=ics&utm_campaign=kalendar-2027&utm_content=appetit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-prazdnik-09@risk-place.ru
+DTSTAMP:20261225T090000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:День риск-менеджера
+DESCRIPTION:С профессиональным праздником! 7 с
+ ентября 2015 года Минтруд России утвердил
+  профессиональный стандарт «Специалист
+  по управлению рисками». С тех пор колле
+ ги отмечают этот день неофициально. Хор
+ оший повод поблагодарить владельцев ри
+ сков\, которые в этом году вовремя подня
+ ли руку.\n\nПо ссылке рассказ о профессии:
+  чем занимается риск-менеджер\, его рабо
+ чая неделя и компетенции: https://risk-place.ru/kto-
+ takoy-risk-menedzher/?utm_source=calendar&utm_medium=ics&utm_campaign=kal
+ endar-2027&utm_content=prazdnik
+URL:https://risk-place.ru/kto-takoy-risk-menedzher/?utm_source=calendar&ut
+ m_medium=ics&utm_campaign=kalendar-2027&utm_content=prazdnik
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
