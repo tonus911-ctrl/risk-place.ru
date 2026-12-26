@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Риск остановки оборудования: расчет стоимости часа</title>
+<meta name="description" content="Сколько стоит час простоя агрегата на производстве, как оценить риск остановки и выбрать запас узлов. Расчет в Excel по 10 агрегатам.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://risk-place.ru/ostanovka-oborudovaniya/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="icon" type="image/png" sizes="120x120" href="/assets/favicon-120.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#14181F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://risk-place.ru/ostanovka-oborudovaniya/">
+<meta property="og:title" content="Риск остановки оборудования: расчет стоимости часа">
+<meta property="og:description" content="Сколько стоит час простоя агрегата на производстве, как оценить риск остановки и выбрать запас узлов. Расчет в Excel по 10 агрегатам.">
+<meta property="og:image" content="https://risk-place.ru/assets/lib/ostanovka-oborudovaniya.png">
+<meta property="og:site_name" content="risk-place.ru">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(96530203,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/96530203" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-82K0ZJ2K9S"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-82K0ZJ2K9S');
+</script>
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Риск остановки оборудования: расчет стоимости часа","description":"Сколько стоит час простоя агрегата на производстве, как оценить риск остановки и выбрать запас узлов. Расчет в Excel по 10 агрегатам.","inLanguage":"ru-RU","author":{"@type":"Person","name":"Евгений Теленков","url":"https://risk-place.ru/telenkov/"},"publisher":{"@type":"Organization","name":"risk-place.ru","url":"https://risk-place.ru/"},"mainEntityOfPage":"https://risk-place.ru/ostanovka-oborudovaniya/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чем стоимость часа отличается от выручки за час?","acceptedAnswer":{"@type":"Answer","text":"Выручка включает затраты, которых при простое нет: сырье, часть энергии. Для решения нужна маржа и дополнительные расходы."}},{"@type":"Question","name":"Где взять вероятность отказа?","acceptedAnswer":{"@type":"Answer","text":"Из журнала ремонтов и данных диагностики. Если истории мало, подойдет оценка механика и производителя."}},{"@type":"Question","name":"Как связать расчет с планом восстановления?","acceptedAnswer":{"@type":"Answer","text":"Допустимый простой задает срок восстановления, а он определяет запас узлов и договоры с ремонтниками."}}]}]}</script>
+</head>
+<body>
+<!--TPL:HEADER-->
+<header class="uh">
+  <div class="uh-bar">
+    <a href="/" class="uh-logo"><span class="uh-mark"><img src="/assets/mayak.png" alt="" width="27" height="27"></span><span class="uh-txt">risk-<span class="lp">place</span>.ru</span></a>
+    <nav class="uh-nav" id="uhNav"><a href="/sertifikaciya-ergp/">Сертификация ERGP</a><a href="/otraslevye-kursy/">Курсы по управлению рисками</a><a href="/dlya-kompanij/">Для компаний</a><a href="/kii-i-pdn-klinik/">Мед. клиникам</a><a href="/biblioteka/" class="act">Методология</a><a href="/o-nas/">О нас</a></nav>
+    <button class="uh-burger" aria-label="Меню">&#9776;</button>
+  </div>
+</header>
+<!--/TPL:HEADER-->
+<!--TPL:HERO-->
+<div class="ph"><div class="in">
+  <div class="crumbs"><a href="/">Главная</a><span class="sep">/</span><a href="/biblioteka/">Библиотека</a><span class="sep">/</span><a href="/otraslevye-riski/">Отраслевые риски</a><span class="sep">/</span>Остановка оборудования</div>
+  <div class="rule"></div>
+  <h1>Риск остановки оборудования: сколько стоит час простоя</h1>
+  <p class="lead">Стоимость часа простоя превращает спор о запасных частях в расчет: видно, какой узел держать на складе, а какой можно ждать.</p>
+  
+  
+  
+</div></div>
+<!--/TPL:HERO-->
+<div class="pb">
+
+<main class="pmain">
+<div class="article">
+<h2 id="chas">Из чего складывается стоимость часа</h2>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Часть</th><th>Как считать</th></tr></thead><tbody><tr><td>Потерянная маржа</td><td>Выпуск в час × маржа на тонну, с поправкой на запас готовой продукции</td></tr><tr><td>Затраты, которые идут и при простое</td><td>Смена, энергия, газ на поддержание температуры</td></tr><tr><td>Повторный пуск</td><td>Разогрев, брак первых часов, расход материалов</td></tr><tr><td>Штрафы</td><td>Условия договоров при срыве отгрузки</td></tr></tbody></table></div>
+<h2 id="uzkoe">Начните с узкого места</h2>
+<p>Простой агрегата, который ограничивает весь поток, останавливает продажи. Агрегат с резервом может стоять без потерь. Отметьте на схеме производства узкое место и запасы до и после него: по ним видно, сколько часов есть до остановки соседнего передела.</p>
+<h2 id="zapas">Когда запасной узел окупается</h2>
+<p>Сравните стоимость узла на складе с ожидаемым убытком от ожидания поставки.</p>
+<div class="table-wrap"><table class="cmp"><thead><tr><th>Показатель</th><th>Условный пример</th></tr></thead><tbody><tr><td>Вероятность отказа за год</td><td>10%</td></tr><tr><td>Срок поставки узла</td><td>60 дней</td></tr><tr><td>Простой с узлом на складе</td><td>3 дня</td></tr><tr><td>Убыток за день простоя</td><td>12 млн ₽</td></tr><tr><td>Ожидаемый убыток без запаса</td><td>0,1 × 60 × 12 = 72 млн ₽</td></tr><tr><td>Ожидаемый убыток с запасом</td><td>0,1 × 3 × 12 = 3,6 млн ₽</td></tr></tbody></table></div>
+<p>Разница 68,4 млн ₽ в год показывает предел разумных затрат на запас. К ожидаемым потерям добавьте вопрос о тяжелом случае: переживет ли компания 60 дней без агрегата.</p>
+<h2 id="shablon">Расчет в Excel</h2>
+<p>Файл считает стоимость часа и ожидаемый убыток по десяти агрегатам и расставляет их по важности.</p>
+<div class="inset"><p><b>Скачать шаблон.</b> Лист «Агрегаты» с формулами, лист «Как заполнить». Формат xlsx.</p><div class="btns"><a class="btn navy" href="/files/raschet-stoimosti-prostoya-agregata.xlsx" download>Скачать xlsx</a></div><p class="note">Значения в примере условные. Файл отдается без регистрации и форм.</p></div>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq"><div class="q">Чем стоимость часа отличается от выручки за час</div><p>Выручка включает затраты, которых при простое нет: сырье, часть энергии. Для решения нужна маржа и дополнительные расходы.</p></div><div class="faq"><div class="q">Где взять вероятность отказа</div><p>Из журнала ремонтов и данных диагностики. Если истории мало, подойдет оценка механика и производителя.</p></div><div class="faq"><div class="q">Как связать расчет с планом восстановления</div><p>Допустимый простой задает срок восстановления, а он определяет запас узлов и договоры с ремонтниками.</p></div>
+
+<div class="prodbox"><div class="prodbox-k">Наше решение по теме</div><div class="prodbox-t">Курс «Риск-менеджмент в горнодобыче и металлургии»</div><p>Производство, экология и финансы оценивают риски в одной шкале. Разбираем добычу, переработку и остановки оборудования.</p><div class="prodbox-f"><span>16 часов, от 20 000 ₽ за участника</span><a class="btn line" href="/kurs-riski-metallurgiya/">Программа курса →</a></div></div>
+<div class="expert">
+  <img src="/assets/exp-telenkov.jpg" alt="Евгений Теленков">
+  <div>
+    <div class="nm"><a href="/telenkov/">Евгений Теленков</a></div>
+    <div class="rl">Директор практики управления рисками · к.э.н. · соавтор шести ГОСТ Р</div>
+    <div class="bio">Пятнадцать лет во главе риск-функций: «Билайн», «Норникель», «Роснефть», риск-консалтинг в Ernst &amp; Young. Директор по рискам нефтехимического мегапроекта стоимостью 20 млрд долларов. Заместитель председателя технического комитета 010 «Менеджмент риска» Росстандарта. Подготовил более 800 специалистов.</div>
+    <div><a href="/o-nas/">Подробнее о практике risk-place →</a></div>
+  </div>
+</div>
+</div>
+<div class="upbox"><span class="k">Раздел 09 · Отраслевые риски</span><a href="/otraslevye-riski/">Обзор раздела →</a><span class="sep">·</span><a class="sec" href="/biblioteka/">Вся библиотека</a></div>
+<div class="rel"><div class="k">Читайте также</div><div class="rel-grid"><a href="/reestr-riskov-gok/" class="rel-card"><div class="rt">Реестр рисков ГОКа →</div><div class="rd">Пример на 15 рисков</div></a><a href="/ozhidaemye-poteri/" class="rel-card"><div class="rt">Ожидаемые потери →</div><div class="rd">Формула расчета</div></a><a href="/programma-strahovaniya/" class="rel-card"><div class="rt">Программа страхования →</div><div class="rd">Что передать страховщику</div></a></div></div>
+</main>
+</div>
+<!--TPL:FOOTER-->
+<footer class="uf"><div class="in">
+  <div class="row1"><a href="/sertifikaciya-ergp/">Сертификация ERGP</a><a href="/otraslevye-kursy/">Курсы по управлению рисками</a><a href="/dlya-kompanij/">Для компаний</a><a href="/kii-i-pdn-klinik/">Мед. клиникам</a><a href="/biblioteka/">Методология</a><a href="/o-nas/">О нас</a><a href="/#contacts">Контакты</a></div>
+  <div class="row1 rowbcm"><span>Непрерывность бизнеса:</span><a href="https://bcm.risk-place.ru/nepreryvnost-biznesa.html">Что такое непрерывность бизнеса</a><a href="https://bcm.risk-place.ru/onivd-ponivd.html">План ОНиВД</a><a href="https://bcm.risk-place.ru/plan-nepreryvnosti-biznesa.html">План непрерывности</a><a href="https://bcm.risk-place.ru/bia-analiz-vozdeystviya.html">Анализ воздействия (BIA)</a><a href="https://bcm.risk-place.ru/iso-22301.html">ISO 22301</a><a href="https://bcm.risk-place.ru/stoimost-dnya-prostoya.html">Стоимость простоя</a><a href="https://bcm.risk-place.ru/materialy.html">Все материалы bcm</a></div>
+  <div class="row2"><span>© 2026 Risk-place</span><a href="/sertifikaciya-ergp/#certificate">Проверить сертификат</a><a href="/politika-konfidencialnosti/">Политика конфиденциальности</a><a href="mailto:info@risk-place.ru">info@risk-place.ru</a><a href="https://t.me/JhonsonTel" target="_blank" rel="noopener">Telegram</a><a href="https://bcm.risk-place.ru/">bcm.risk-place.ru (непрерывность)</a><a href="https://risk-place.org/">risk-place.org (EN, AR)</a></div>
+</div></footer>
+<script>(function(){var b=document.querySelector('.uh-burger');if(b)b.addEventListener('click',function(){document.getElementById('uhNav').classList.toggle('open');});})();</script>
+<script>/*dl-goal-v2*/document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var f=a.getAttribute("href")||"";if(!/(^|\/)files\/[^?#]+\.(docx|xlsx|pdf|pptx|zip)([?#]|$)/i.test(f))return;try{ym(96530203,"reachGoal","download",{file:f});ym(96530203,"params",{download:f});}catch(x){}try{gtag("event","download",{file:f});}catch(x){}});</script>
+<script>/*faq-acc-v1*/(function(){var f=document.querySelectorAll('.faq');if(!f.length)return;document.documentElement.classList.add('faq-js');Array.prototype.forEach.call(f,function(x){var q=x.querySelector('.q');if(!q)return;q.setAttribute('role','button');q.setAttribute('tabindex','0');q.setAttribute('aria-expanded','false');function t(){var o=x.classList.toggle('open');q.setAttribute('aria-expanded',o?'true':'false');}q.addEventListener('click',t);q.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});})();</script>
+<!--/TPL:FOOTER-->
+</body>
+</html>
