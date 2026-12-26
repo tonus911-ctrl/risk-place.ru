@@ -1,0 +1,23 @@
+/* Главная risk-place.ru, тест 25.12.2026. Только новые блоки (gl-), остальное из site.css. */
+.gl-a,.gl-3{--sage:#E3EFE9;--sage-d:#4F8572;--sky:#E5EDF6;--sky-d:#4A6F94;--lav:#EDE9F5;--lav-d:#6B5C94;--sand:#F6EFE2;--sand-d:#9A7629;--peach:#FBEAE2;--peach-d:#AF5E44}
+.gl-a{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--r);padding:clamp(24px,3vw,38px);display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:clamp(28px,4vw,60px);align-items:center;margin-bottom:18px}
+.gl-a .k,.gl-s .k{font-size:13px;color:var(--dim);margin-bottom:8px}
+.sec .gl-a h3{font-size:clamp(22px,2.2vw,27px);margin-bottom:12px}.sec .gl-a h3 a,.sec .gl-s h3 a,.sec .gl-c h3 a{color:var(--ink)}.sec .gl-a h3 a:hover,.sec .gl-s h3 a:hover,.sec .gl-c h3 a:hover{color:var(--navy)}
+.gl-a p,.gl-s p,.gl-c p{font-size:15.5px;line-height:1.6;color:var(--muted);margin:0 0 14px}
+.gl-m{font-size:15px;font-weight:500;color:var(--ink)}.gl-a .btn{margin-top:20px}
+.gl-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gl-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gl-s,.gl-c{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,2.1vw,28px);display:flex;flex-direction:column}
+.gl-2 .gl-s .hero-fig.gl-f{margin:0 0 20px;width:100%;max-width:none;max-height:none;justify-self:stretch}.gl-2 .gl-s .gl-f svg{width:100%;max-width:none;height:auto;display:block}
+.gl-s h3,.gl-c h3{margin:0 0 10px}.gl-s p{flex:1}
+.gl-go{font-size:15px;font-weight:600;color:var(--navy);margin-top:12px}.gl-go:hover{color:var(--gold-dark)}
+.gl-all{margin:20px 0 0;font-size:15px;display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}.gl-all span{color:var(--dim);font-size:14px}.gl-all a{font-weight:600;color:var(--navy)}
+.gl-i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}.gl-i svg{width:24px;height:24px}.i-sand{background:var(--sand)}.i-sky{background:var(--sky)}.i-sage{background:var(--sage)}
+.gl-t{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px;flex:1;align-content:flex-start}.gl-t a,.gl-t span{font-size:13.5px;line-height:1.3;color:var(--ink);background:var(--panel-2);border-radius:999px;padding:6px 12px}.gl-t a:hover{background:var(--sand)}
+.gl-k{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:clamp(28px,5vw,80px);align-items:center}.gl-n{font-size:14px;color:var(--dim);margin:14px 0 0}
+.gl-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}.gl-b a{display:block;padding:16px 0;border-top:1px solid var(--line)}.gl-b b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;color:var(--ink);margin-bottom:3px}.gl-b span{font-size:14.5px;line-height:1.5;color:var(--muted)}.gl-b a:hover b{color:var(--navy)}
+@media(max-width:1020px){.gl-a,.gl-3{grid-template-columns:minmax(0,1fr)}.gl-b{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.gl-2,.gl-b{grid-template-columns:minmax(0,1fr)}.gl-b a{padding:13px 0}}
+.gl-free p{margin-bottom:22px;flex:1}
+.gl-2 .gl-s .gl-f figcaption{max-width:none;margin:8px 0 0;text-align:left}
+.gl-h .grp{margin-bottom:12px}.gl-a p b{font-weight:600;color:var(--ink)}.gl-r{padding:12px 0 8px}.gl-r h2{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.25;margin:0 0 9px}.gl-r h2 a{color:var(--ink)}.gl-r h2 a:hover{color:var(--navy)}.gl-r p{font-size:14.5px;line-height:1.55;color:var(--muted);margin:0 0 10px}.gl-r .gl-m{font-size:14.5px}.gl-r .btn{margin-top:14px}
+.clin .pr{height:auto;background:none;border:0;border-radius:0;overflow:visible;margin:0 0 2px;padding:0}

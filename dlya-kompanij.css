@@ -1,0 +1,46 @@
+/* «Для компаний» v7. Шрифты, цвета, кнопки, секции и форма берутся из site.css (классы главной). */
+.dk-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(28px,4vw,60px);align-items:center}
+.dk-hero h1{font-size:clamp(29px,3.2vw,42px);line-height:1.1;margin-bottom:16px}
+.dk-flow svg{display:block;width:100%;height:auto;overflow:visible;opacity:.75}
+.dk-flow .g{fill:#CFC3C5}.dk-flow .w{fill:var(--navy)}.dk-flow .y{fill:var(--gold)}.dk-flow .s{fill:#8FB3A6}
+.dk-steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px}
+.dk-steps a{border-top:1px solid var(--line-3);padding:12px 10px 0 0;font-family:var(--serif);font-size:15px;line-height:1.35;color:var(--ink)}
+.dk-steps a:hover{color:var(--navy);border-color:var(--gold)}
+.dk-steps span{display:block;font-size:13px;letter-spacing:.1em;color:var(--gold-mid)}
+/* глава: номер и заголовок слева, услуги справа */
+.dk-ch{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,88px)}
+.dk-n{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,64px);line-height:1;color:var(--gold);margin-bottom:18px}
+.dk-ch h2{margin-bottom:14px}
+.dk-hero .cta-row{margin-top:24px}
+.dk-ch .in-p,.dk-top .in-p{font-size:16px;line-height:1.6;color:var(--muted)}
+.dk-row{padding:24px 0 26px;border-top:1px solid var(--line-3)}
+.dk-row:last-child{border-bottom:1px solid var(--line-3)}
+.dk-row h3{font-size:clamp(20px,2vw,25px);line-height:1.25;margin-bottom:8px}
+.dk-row h3 a,.dk-col h3 a{display:flex;justify-content:space-between;gap:16px}
+.dk-row h3 a::after,.dk-col h3 a::after{content:'→';font-family:var(--sans);font-weight:400;color:var(--gold-mid);transition:transform .2s}
+.dk-row h3 a:hover,.dk-col h3 a:hover{color:var(--navy)}
+.dk-row h3 a:hover::after,.dk-col h3 a:hover::after{transform:translateX(5px)}
+.dk-row p,.dk-col p{font-size:15.5px;line-height:1.6;color:var(--muted)}
+.dk-row p{max-width:54ch}
+.dk-m{display:block;font-size:14px;color:var(--gold-dark);margin-top:12px}
+.dk-m a{font-weight:500;color:var(--navy);border-bottom:1px solid var(--line-3)}
+.dk-row .dk-ex{font-size:13.5px;line-height:1.55;color:var(--dim);margin-top:10px;padding-left:14px;border-left:2px solid var(--line-3)}
+/* глава с экраном дашборда */
+.dk-wide{grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4.5vw,64px)}
+.dk-wide .dk-m{margin:20px 0 22px}
+/* обучение: три колонки */
+.dk-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,88px);align-items:end;margin-bottom:clamp(28px,3vw,40px)}
+.dk-top h2{margin:0}
+.dk-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
+.dk-col{border-top:2px solid var(--gold);padding-top:20px;display:flex;flex-direction:column}
+.dk-col .w{font-size:14px;color:var(--gold-dark);margin-bottom:8px}
+.dk-col h3{font-size:clamp(19px,1.8vw,22px);margin-bottom:10px}
+.dk-col p{flex:1}
+.dk-col .dk-m{font-family:var(--serif);font-size:18px;color:var(--navy);margin-top:18px}
+.dk-note{font-size:13px;color:var(--dim);margin-top:26px}
+@media(max-width:860px){
+  .dk-hero,.dk-ch,.dk-ba,.dk-top,.dk-cols{grid-template-columns:minmax(0,1fr)}
+  .dk-top{gap:14px}.dk-cols{gap:30px}
+  .dk-n{margin-bottom:12px}
+}
+@media(max-width:860px){.dk-flow{max-width:340px}}
