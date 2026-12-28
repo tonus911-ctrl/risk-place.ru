@@ -102,13 +102,12 @@ h1,h2,h3,h4{color:var(--ink);text-wrap:pretty}
 
 /* ═══ ПОДВАЛ (классы .uf) ═══ */
 .uf{background:var(--ink);color:#B9BCC4;padding:16px var(--gx);margin-top:auto}
-.uf .in{padding:0}
-.uf .row1{display:flex;flex-wrap:wrap;gap:6px 20px;padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12)}
-.uf .row1 a{color:rgba(255,255,255,.92);font-size:13.5px}
-.uf .row1 a:hover{color:var(--gold)}
-.uf .row2{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:12px;color:#9DA3AD}
-.uf .row2 a{color:#9DA3AD}
-.uf .row2 a:hover{color:#fff}
+.uf .in{padding:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px}
+.uf1,.uf2{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.uf1 a{color:rgba(255,255,255,.92);font-size:13.5px;line-height:28px}
+.uf2 a,.uf2 span{color:#A9AEB8;font-size:12.5px;line-height:28px}
+.uf1 a:hover,.uf2 a:hover{color:var(--gold)}
+@media(max-width:760px){.uf{padding-top:10px;padding-bottom:10px}.uf1 a,.uf2 a,.uf2 span{line-height:32px}}
 
 /* ═══ ПОЛОСА ЗАГОЛОВКА ВНУТРЕННЕЙ СТРАНИЦЫ (.ph) ═══ */
 .ph{background:var(--panel);border-bottom:1px solid var(--line);padding:clamp(18px,2vw,26px) 0 clamp(20px,2.2vw,28px)}
@@ -737,10 +736,6 @@ th{background:var(--panel);font-weight:700;color:var(--ink)}
 .quiz .done-box{display:block;margin-bottom:14px}
 .quiz .restart{margin-top:22px;text-align:center}
 
-/* 01.10.2026, батч Б1: строка ссылок на bcm в подвале */
-.uf .rowbcm{font-size:12.5px;gap:6px 14px}
-.uf .rowbcm span{color:#9DA3AD}
-.uf .rowbcm a{color:rgba(255,255,255,.78);font-size:12.5px}
 /* 02.10.2026, батч Б5: имя автора в блоке эксперта ведет на страницу автора */
 .expert .nm a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
 .expert .nm a:hover{color:var(--gold)}
