@@ -1,0 +1,101 @@
+/* Внутренняя страница методологии risk-place.ru, единый шаблон (Евгений 30.12.2026).
+   Подключается после site.css и product.css: сетка, заголовки и герой общие с продуктовыми страницами (.rs-hero, .rs-w, .rs-g).
+   Здесь только детали статьи: перечень признаков, файл для скачивания, таблица, шаги, карточка образца, низ страницы.
+   Правила: заголовки Lora 600 (38, 28, 20), цифры Lora 22, текст Golos 16, подписи Golos 14, других размеров нет; карточки белые с тонкой рамкой; цвет только у уровней риска. */
+.mx p{font-size:16px;line-height:1.65;color:var(--text);margin:0 0 14px;text-wrap:pretty}
+.mx p:last-child{margin-bottom:0}
+.mx b{font-weight:600}
+.mx .rs-g .hl p,.ph .rs-hero .lead{font-size:16px;line-height:1.65}
+.mx .hl p+p{margin-top:-8px}
+.mx .faq .q{font-weight:600}
+.mx .prodbox-k,.mx .prodbox-f span{font-size:14px}
+.ph .crumbs{font-size:14px;margin-bottom:22px}.ph .crumbs a{font-weight:400}
+.mx .btn,.ph .btn{font-size:14px;font-weight:600}
+.mx section>.hl h2{margin-bottom:22px}
+.mx section p a,.mx section li a,.mx section td a{color:var(--navy);border-bottom:1px solid var(--line-3)}
+.mx section p a:hover,.mx section li a:hover{border-bottom-color:var(--navy)}
+.mx .note{font-size:14px;line-height:1.55;color:var(--dim);max-width:none}
+@media(min-width:861px){.mx .rs-g>.hl{position:sticky;top:88px;align-self:start}}
+/* перечень */
+.mx .ls{list-style:none;margin:0 0 18px;padding:0}
+.mx .ls li{font-size:16px;line-height:1.55;color:var(--ink);padding:12px 0 12px 28px;border-top:1px solid var(--line-2);position:relative}
+.mx .ls li:last-child{border-bottom:1px solid var(--line-2)}
+.mx .ls li::before{content:'';position:absolute;left:4px;top:20px;width:10px;height:5px;border:solid var(--gold-mid);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.mx .lb{color:var(--ink);font-weight:600;margin-bottom:6px}
+/* файл для скачивания: одна строка-карточка */
+.dl{background:#fff;border:1px solid var(--line);border-radius:14px}
+.dl>div{display:grid;grid-template-columns:minmax(0,1fr) 244px;gap:14px 28px;align-items:center;padding:22px 24px}
+.dl>div+div{border-top:1px solid var(--line-2)}
+.mx .dl p{font-size:16px;line-height:1.55;margin:0 0 6px}.mx .dl p:last-child{margin:0}
+.mx .dl .btn{margin:0;width:100%;padding-left:14px;padding-right:14px}
+.dl .fn{display:block;font-size:14px;line-height:1.4;color:var(--dim);text-align:center;margin-top:8px}
+/* таблица без вертикальных линий */
+.mx .table-wrap{margin:0}
+.mx .cmp{width:100%;border-collapse:collapse}
+.mx .cmp th{text-align:left;font-weight:400;font-size:14px;color:var(--dim);padding:0 22px 10px 0;background:none;border:0}
+.mx .cmp td{vertical-align:top;border:0;border-top:1px solid var(--line-2);padding:14px 22px 14px 0;font-size:16px;line-height:1.55;color:var(--text)}
+.mx .cmp td:first-child{font-weight:600;color:var(--ink);width:27%}.mx .cmp td:last-child{width:27%}
+.mx .cmp td:last-child,.mx .cmp th:last-child{padding-right:0}
+/* шаги */
+.mx ol.st{list-style:none;margin:0;padding:0;counter-reset:s}
+.mx ol.st li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);padding:16px 0;border-top:1px solid var(--line-2);font-size:16px;line-height:1.6;color:var(--text)}
+.mx ol.st li:first-child{border-top:0;padding-top:2px}
+.mx ol.st li::before{content:counter(s);font-family:var(--serif);font-size:22px;line-height:1.1;color:var(--gold-mid)}
+.mx ol.st b{display:block;font-size:16px;line-height:1.4;color:var(--ink);margin-bottom:2px}
+/* карточка образца: поле слева, значение справа */
+.smp{background:#fff;border:1px solid var(--line);border-radius:14px;margin:0;padding:6px 24px}
+.smp>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 20px;padding:15px 0;border-top:1px solid var(--line-2)}
+.smp>div:first-child{border-top:0}
+.smp dt{font-size:14px;line-height:1.7;color:var(--dim)}
+.smp dd{margin:0;font-size:16px;line-height:1.55;color:var(--ink)}
+.smp dd ul{list-style:none;margin:0;padding:0}.smp dd li{padding:0 0 5px}.smp dd li:last-child{padding:0}
+/* в карточке значения начинаются с заглавной буквы */
+.smp dd::first-letter,.smp dd li::first-letter,.lv small::first-letter,.lv span::first-letter,.mx .ls li::first-letter,.rl3 b::first-letter{text-transform:uppercase}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lv>div{border-radius:10px;padding:12px 14px}
+.lv small{display:block;font-size:14px;line-height:1.4;color:var(--ink)}
+.lv b{display:block;font-family:var(--serif);font-weight:400!important;font-size:22px;line-height:1.3;color:var(--ink);margin:2px 0;white-space:nowrap}
+.lv span{display:block;font-size:14px;line-height:1.4;color:var(--text)}
+.z-r{background:#F3CFC4}.z-o{background:#F9DFC6}.z-y{background:#F6EBC8}.z-g{background:#DCEBE3}
+.mx .smp .pl{font-size:16px;line-height:1.55;color:var(--ink);margin:0}
+.kr span::first-letter{text-transform:uppercase}
+.kr{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.kr span{font-size:14px;line-height:1.35;border-radius:8px;padding:6px 11px;color:var(--ink)}
+.smp+.dl{margin-top:16px}
+/* роли */
+.rl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;margin:0 0 22px;padding:0 0 22px;border-bottom:1px solid var(--line-2)}
+.rl3 small{display:block;font-size:14px;color:var(--dim);margin-bottom:3px}.rl3 b{display:block;font-size:16px;line-height:1.4;color:var(--ink)}
+.mx .faq p{margin:10px 0 4px 26px;max-width:none}
+/* низ страницы: решение и автор рядом, затем статьи */
+.mx-2{display:grid;grid-template-columns:5fr 7fr;gap:18px}
+.mx .prodbox,.mx .expert{margin:0;border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.mx .prodbox{display:flex;flex-direction:column}.mx .prodbox p{font-size:16px;line-height:1.6;color:var(--text)}
+.mx .prodbox-f{margin-top:auto;padding-top:8px}.mx .prodbox .btn{margin-top:0}
+.mx .expert .nm{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.3;margin-bottom:4px}.mx .expert .nm a{border:0}
+.mx .expert .rl{font-size:14px;font-weight:400;color:var(--dim);margin-bottom:10px}
+.mx .expert .bio{font-size:16px;line-height:1.6;color:var(--text);margin-bottom:10px}
+.mx .expert .bio+div a{font-size:16px;border-bottom:1px solid var(--line-3)}
+.mx .rel{margin:0}.mx .rel-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mx .rel-card{border-radius:12px;padding:18px 20px}
+.mx .rel-card .rt{background:none;border:0;border-radius:0;padding:0;margin:0 0 5px;display:block;font-size:16px;font-weight:600;line-height:1.4}.mx .rel-card .rd{font-size:14px;color:var(--muted)}
+.mx .up a{white-space:nowrap}
+/* рисунок первого экрана: мини-карточка */
+.fc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 8px 24px rgba(60,20,28,.06)}
+.fc .t{font-family:var(--serif);font-weight:600;font-size:16px;line-height:1.3;color:var(--ink);margin:0 0 12px}
+.fc .lv{gap:8px}.fc .lv>div{padding:8px 12px}.fc .lv small{font-size:14px}.fc .lv b{font-size:22px;margin:0}
+.fc dl{margin:10px 0 0;font-size:14px;line-height:1.45}
+.fc dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:6px 0;border-top:1px solid var(--line-2)}
+.fc dl div:first-child{border-top:0}.fc dl div:last-child{padding-bottom:0}
+.fc dt{color:var(--dim)}.fc dd{margin:0;color:var(--ink)}
+.fcap{font-size:14px;color:var(--dim);text-align:center;margin-top:8px}
+@media(max-width:860px){.mx-2,.mx .rel-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+  .dl>div{grid-template-columns:minmax(0,1fr);padding:20px}.mx .dl .btn{width:100%}
+  .smp{padding:4px 18px}.smp>div{grid-template-columns:minmax(0,1fr)}
+  .smp .lv{grid-template-columns:minmax(0,1fr)}.rl3{grid-template-columns:minmax(0,1fr)}
+  .fc .lv>div{padding:8px 9px}.fc .lv{gap:6px}
+  .mx .cmp thead{display:none}.mx .cmp,.mx .cmp tbody,.mx .cmp tr,.mx .cmp td{display:block;width:auto!important;min-width:0!important;white-space:normal}
+  .mx .cmp tr{border-top:1px solid var(--line-2);padding:14px 0}.mx .cmp tr:first-child{border-top:0;padding-top:0}
+  .mx .cmp td{border:0;padding:0 0 4px}.mx .cmp td[data-l]::before{content:attr(data-l) ': ';color:var(--dim)}
+  .mx .expert{padding:20px}
+}
