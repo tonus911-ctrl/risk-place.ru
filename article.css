@@ -1,56 +1,146 @@
-/* Статья методологии risk-place.ru, единый вид (Евгений 30.12.2026: просто, аккуратно, одинаково на всех страницах).
-   Включается шапкой head-statya (body class="st"). Разметка статьи не меняется, все задано здесь.
-   Одна колонка 760 px. Заголовки Lora 600, текст Golos 16, подписи 14. Плашка одна: файл для скачивания. */
-.st .ph>.in,.st .pb{max-width:calc(760px + 2*var(--gx))}
-/* заголовок страницы */
-.st .ph{padding:22px 0 30px}
+/* Статья методологии risk-place.ru, единый вид, редакция 01.01.2027 (Евгений: ширина сайта, легкий герой, больше структуры).
+   Включается шапкой head-statya (body class="st"). Ширина как у меню и продуктовых страниц.
+   Блоки: st-duo две колонки, st-card карточка, st-check список с галочками, st-num число, st-groups группы,
+   st-tabs вкладки, st-sheet образец документа, st-lv уровни, st-thr пороги, st-steps шаги, st-flow роли; полоса: cls "st-band". */
+/* герой: заголовок, одна фраза, кнопки */
+.st .ph{padding:22px 0 44px;min-height:0;display:block}
 .st .ph .rule,.st .ph .eyebrow{display:none}
-.st .crumbs{font-size:14px;margin-bottom:18px}.st .crumbs a{font-weight:400;color:var(--muted)}.st .crumbs a:hover{color:var(--navy)}
-.st .ph h1{font-size:clamp(27px,3vw,34px);line-height:1.2;margin-bottom:12px}
-.st .ph .lead{font-size:16px;line-height:1.65;max-width:none}
+.st .crumbs{font-size:14px;margin-bottom:30px}.st .crumbs a{font-weight:400;color:var(--muted)}.st .crumbs a:hover{color:var(--navy)}
+.st .ph h1{font-size:clamp(28px,3.5vw,42px);line-height:1.15;margin-bottom:14px;max-width:none}
+.st .ph .lead{font-size:18px;line-height:1.6;max-width:44em}
+.st .ph .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 /* текст */
-.st .pb{padding-top:36px;padding-bottom:56px}
-.st .pmain p,.st .pmain li,.st .faq p{font-size:16px;line-height:1.65;color:var(--text);max-width:none}
-.st .pmain p{margin:0 0 14px}
+.st .pb{display:block;padding-top:0;padding-bottom:64px}
+.st .pmain{max-width:none}
+.st .pmain p,.st .pmain li,.st .pmain dd,.st .faq p{font-size:17px;line-height:1.6;color:var(--text);max-width:none}
+.st .pmain p{margin:0 0 14px}.st .pmain p:last-child{margin-bottom:0}
 .st .pmain b,.st .pmain strong{font-weight:600}
-.st .pmain h2{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.3;letter-spacing:0;margin:42px 0 12px;padding:0;border:0}
-.st .article>h2:first-child{margin-top:0}
-.st .pmain h3{font-size:16px;font-weight:600;line-height:1.45;margin:24px 0 6px}
-.st .pmain ul,.st .pmain ol{margin:0 0 16px;padding:0 0 0 22px}
+.st .pmain h2{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.4vw,30px);line-height:1.25;letter-spacing:-.005em;margin:0 0 22px;padding:0;border:0}
+.st .pmain h3{font-size:18px;font-weight:600;line-height:1.4;color:var(--ink);margin:26px 0 8px}
+.st .st-sec>h3:first-of-type{margin-top:0}
+.st .pmain ul,.st .pmain ol{max-width:none;margin:0 0 16px;padding:0 0 0 22px}
 .st .pmain li{margin:0 0 8px;padding-left:4px}.st .pmain ol li::marker{color:var(--navy);font-weight:600}
-.st .pmain .note,.st .pmain .small{font-size:14px;line-height:1.55;color:var(--dim)}
+.st .pmain .note,.st .pmain .small{font-size:14px;line-height:1.55;color:var(--dim);max-width:none}
+.st .btn{font-size:15px;font-weight:600}
+.st .pmain .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}.st .pmain .btns+p{margin-top:12px}
+/* разделы */
+.st .article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px}
+.st .article>*{grid-column:1/-1;min-width:0}
+.st .st-sec{padding:52px 0;border-top:1px solid var(--line)}
+.st .st-sec:first-child,.st .st-sec.st-band,.st .st-sec.st-band+.st-sec{border-top:0}
+.st .st-sec.st-band{background:var(--panel-2);box-shadow:0 0 0 100vmax var(--panel-2);clip-path:inset(0 -100vmax)}
+.st [id]{scroll-margin-top:84px}
+/* две колонки */
+.st .st-duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 48px;align-items:start}
+.st .st-duo h3{margin-top:0}
+.st .st-card{background:var(--panel-2);border-radius:12px;padding:28px 30px;height:100%}
+.st .st-card.w{background:#fff;border:1px solid var(--line-3)}
+.st .st-card h3{font-family:var(--serif);font-size:21px;margin-bottom:12px}
+/* галочки */
+.st .pmain ul.st-check{list-style:none;margin:0;padding:0}
+.st .pmain .st-check li{position:relative;margin:0;padding:10px 0 10px 32px;border-top:1px solid var(--line)}
+.st .pmain .st-check li:first-child{border-top:0}
+.st .st-check li::before{content:'';position:absolute;left:4px;top:16px;width:14px;height:8px;border:solid var(--navy);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+/* число */
+.st .st-num{display:flex;gap:22px;align-items:center;margin-top:26px;padding-left:20px;border-left:3px solid var(--gold)}
+.st .pmain .st-num b{font-family:var(--serif);font-size:42px;line-height:1;color:var(--navy);white-space:nowrap}
+.st .pmain .st-num p{font-size:16px}
+/* группы в колонках */
+.st .st-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.st .st-groups>div{background:#fff;border:1px solid var(--line-3);border-top:3px solid var(--navy);border-radius:10px;padding:22px 24px 10px}
+.st .st-groups>div:nth-child(2){border-top-color:var(--gold)}.st .st-groups>div:nth-child(3){border-top-color:var(--green)}
+.st .st-groups h3{font-family:var(--serif);font-size:20px;margin:0 0 10px}
+.st .st-groups dt{font-size:17px;font-weight:600;color:var(--ink);padding-top:14px;border-top:1px solid var(--line)}
+.st .pmain .st-groups dd{font-size:16px;line-height:1.5;margin:3px 0 14px}
+/* вкладки */
+.st .st-tabs{display:flex;flex-wrap:wrap;gap:0 8px}
+.st .st-tabs>input{position:absolute;opacity:0;pointer-events:none}
+.st .st-tabs>label{order:0;cursor:pointer;font-size:16px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line-3);border-radius:999px;padding:10px 20px}
+.st .st-tabs>label:hover{color:var(--navy)}
+.st .st-tabs>input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.st .st-tabs>input:focus-visible+label{outline:2px solid var(--gold);outline-offset:3px}
+.st .st-pane{order:1;display:none;width:100%;margin-top:18px}
+.st .st-tabs>input:nth-of-type(1):checked~.st-pane:nth-of-type(1),.st .st-tabs>input:nth-of-type(2):checked~.st-pane:nth-of-type(2),.st .st-tabs>input:nth-of-type(3):checked~.st-pane:nth-of-type(3){display:block}
+/* образец документа */
+.st .st-sheet{background:#fff;border:1px solid var(--line-3);border-radius:12px;overflow:hidden}
+.st .st-sheet-h{padding:22px 30px;border-bottom:1px solid var(--line)}
+.st .st-sheet-h span{font-size:14px;color:var(--gold-dark)}
+.st .st-sheet-h h3{font-family:var(--serif);font-size:22px;margin:4px 0 0}
+.st .st-sheet-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;padding:26px 30px 28px}
+.st .st-sheet dt{font-size:14px;color:var(--dim)}
+.st .pmain .st-sheet dd{font-size:16px;line-height:1.5;color:var(--ink);margin:2px 0 16px}.st .pmain .st-sheet dd:last-child{margin-bottom:0}
+.st .st-sheet h4{font-size:16px;font-weight:600;color:var(--ink);line-height:1.4;margin:0 0 12px}.st .st-sheet .st-lv+h4{margin-top:26px}
+.st .st-sheet-f{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;padding:18px 30px;border-top:1px solid var(--line)}
+.st .pmain .st-sheet-f p{margin:0;font-size:16px}
+/* уровни риска: полоса на шкале 25 баллов */
+.st .st-lv>div{display:grid;grid-template-columns:100px 1fr 30px;gap:0 12px;align-items:center;margin-bottom:12px}
+.st .st-lv .l{font-size:16px;color:var(--ink)}.st .st-lv b{font-size:18px;color:var(--ink);text-align:right}
+.st .st-lv .b{height:12px;border-radius:6px;background:var(--line-2);overflow:hidden}.st .st-lv i{display:block;height:100%;border-radius:6px}
+.st .st-lv .d{grid-column:2/-1;font-size:14px;line-height:1.45;color:var(--dim);margin-top:3px}
+.st .st-lv .r i{background:#B8402A}.st .st-lv .o i{background:#DB8A3C}.st .st-lv .y i{background:#DDB93F}.st .st-lv .g i{background:#3D7A6B}
+.st .n6 i{width:24%}.st .n12 i{width:48%}.st .n15 i{width:60%}.st .n16 i{width:64%}.st .n20 i{width:80%}
+/* пороги индикатора */
+.st .st-thr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.st .st-thr>div{border-radius:8px;padding:8px 12px 9px;font-size:14px;color:var(--ink)}
+.st .pmain .st-thr b{display:block;font-size:19px;line-height:1.3}
+.st .st-thr .g{background:#DDEBE5}.st .st-thr .y{background:#F8EBC4}.st .st-thr .r{background:#F5D8D0}
+/* шаги */
+.st .pmain ol.st-steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px 28px;margin:26px 0 0;padding:0}
+.st .pmain .st-steps li{counter-increment:s;grid-column:span 3;position:relative;margin:0;padding:54px 0 0}
+.st .pmain .st-steps li:nth-child(n+5):nth-last-child(-n+3){grid-column:span 4}
+.st .st-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.st .st-steps li::after{content:'';position:absolute;left:48px;right:0;top:18px;border-top:1px solid var(--line-3)}
+.st .st-steps h3{margin:0 0 6px}.st .pmain .st-steps p{font-size:16px;line-height:1.5}
+/* роли по порядку */
+.st .st-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:36px}
+.st .st-flow>div{position:relative;background:var(--panel-2);border-radius:10px;padding:18px 22px}
+.st .st-flow>div+div::before{content:'→';position:absolute;left:-23px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--gold-mid)}
+.st .st-flow span{display:block;font-size:14px;color:var(--gold-dark);margin-bottom:2px}.st .pmain .st-flow b{font-size:17px;line-height:1.4;color:var(--ink)}
 /* таблица */
-.st .table-wrap{margin:16px 0 20px}
-.st .article .cmp{margin:0;font-size:15px}
-.st .cmp th{background:none;border:0;border-bottom:1px solid var(--line-3);padding:0 16px 9px 0;font-size:14px;font-weight:400;color:var(--dim)}
-.st .cmp td{border:0;border-bottom:1px solid var(--line);padding:11px 16px 11px 0;font-size:15px;line-height:1.5;color:var(--text)}
+.st .table-wrap{margin:18px 0 22px;border:1px solid var(--line-3);border-radius:10px;background:#fff}
+.st .article .cmp{margin:0;font-size:16px;border:0}
+.st .cmp th{background:var(--panel-2);border:0;padding:13px 20px;font-size:15px;font-weight:600;color:var(--ink)}
+.st .cmp td{border:0;border-top:1px solid var(--line);padding:13px 20px;font-size:16px;line-height:1.5;color:var(--text)}
 .st .cmp td:first-child{color:var(--ink);font-weight:500}
-.st .cmp th:last-child,.st .cmp td:last-child{padding-right:0}
-/* картинка: одна ширина, тонкая рамка, подпись 14 */
+/* картинка */
 .st .article figure{margin:20px 0 24px}
-.st .article figure img,.st .article figure svg,.st .article>img,.st .article>svg{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.st .article figure img,.st .article figure svg{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
 .st .article figcaption{font-size:14px;line-height:1.5;color:var(--dim);margin-top:8px}
-/* файл для скачивания */
-.st .inset{background:var(--panel-2);border:0;border-radius:10px;padding:22px 24px;margin:16px 0 0}
-.st .inset p{margin-bottom:12px}.st .inset .btns{margin:0 0 12px}.st .inset>:last-child{margin-bottom:0}
-.st .btn{font-size:14px;font-weight:600}
-/* вопросы */
-.st .faq{padding:14px 0}.st .faq .q{font-size:16px;font-weight:600}.st .faq p{margin:8px 0 2px 26px}
-/* низ страницы: решение, автор, раздел, статьи. Один порядок и один вид везде */
-.st .prodbox{border:1px solid var(--line-3);border-radius:10px;padding:22px 24px;margin:44px 0 0}
-.st .prodbox-k{font-size:14px;color:var(--dim)}.st .prodbox-t{font-size:20px}.st .prodbox-f span{font-size:14px}
-.st .expert,.st .pmain .prodbox+.expert{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:28px 0 0;margin:32px 0 0;gap:20px}
-.st .expert .nm{font-size:16px;font-weight:600}.st .expert .nm a{border:0}
+/* плашка файла из прежней разметки */
+.st .inset{background:var(--panel-2);border:0;border-radius:12px;padding:28px 30px;margin:18px 0 0}
+/* вопросы: заголовок слева, ответы справа */
+.st .st-faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 48px}
+.st .faq{padding:18px 0}.st .faq:first-child{border-top:0;padding-top:4px}.st .faq .q{font-size:18px;font-weight:600}.st .pmain .faq p{margin:10px 0 2px 26px}
+/* низ: решение и автор рядом, затем раздел и статьи */
+.st .prodbox,.st .pmain .prodbox+.expert{grid-column:auto;margin:0;border:1px solid var(--line-3);border-radius:12px;background:#fff;padding:28px 30px}
+.st .prodbox{display:flex;flex-direction:column}.st .prodbox-f{margin-top:auto;padding-top:16px}
+.st .prodbox-k{font-size:14px;color:var(--dim)}.st .prodbox-t{font-size:21px}.st .prodbox-f span{font-size:14px}
+.st .expert{gap:20px}.st .expert .nm{font-size:18px;font-weight:600}.st .expert .nm a{border:0}
 .st .expert .rl{font-size:14px;font-weight:400;color:var(--dim);margin-bottom:8px}
-.st .expert .bio{font-size:14px;line-height:1.6;color:var(--text);margin-bottom:6px}.st .expert .bio+div a{font-size:14px}
-.st .rel{margin:32px 0 0;padding-top:28px;border-top:1px solid var(--line)}
-.st .rel .k,.st .upbox .k{font-family:var(--sans);font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink);margin-bottom:8px}
-.st .rel-grid{display:block}
-.st .rel-card{display:block;background:none;border:0;border-radius:0;padding:7px 0}
-.st .rel-card .rt{display:inline;font-size:16px;font-weight:400;color:var(--navy);margin:0}
-.st .rel-card:hover .rt{text-decoration:underline;text-underline-offset:3px}
-.st .rel-card .rd{font-size:14px;color:var(--dim);margin-top:2px}
-.st .upbox{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0 0;margin:32px 0 0}
-.st .upbox .k{margin-bottom:0}.st .upbox a{font-size:16px;font-weight:400}
-@media(max-width:600px){.st .inset,.st .prodbox{padding:18px}.st .pmain h2{font-size:21px;margin-top:34px}.st .inset .btn{width:100%}}
-.st .ph{min-height:0;display:block}
+.st .expert .bio{font-size:15px;line-height:1.55;color:var(--text);margin-bottom:8px}.st .expert .bio+div a{font-size:15px}
+.st .rel{margin:0;padding-top:40px}
+.st .rel .k{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink);margin-bottom:16px}
+.st .rel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.st .rel-card{display:block;background:#fff;border:1px solid var(--line-3);border-radius:10px;padding:18px 20px}.st .rel-card:hover{border-color:var(--navy)}
+.st .rel-card .rt{font-size:17px;font-weight:600;color:var(--navy);margin:0 0 4px}.st .rel-card .rd{font-size:15px;line-height:1.5;color:var(--muted)}
+.st .upbox{background:none;border:0;padding:0;margin:28px 0 0}.st .upbox .k{font-family:var(--sans);font-size:15px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--dim)}.st .upbox a{font-size:15px}
+@media(max-width:900px){
+  .st .article,.st .st-duo,.st .st-sheet-b,.st .st-faq,.st .st-groups,.st .rel-grid{grid-template-columns:minmax(0,1fr)}
+  .st .prodbox+.expert{margin-top:20px!important}
+  .st .pmain .st-steps li,.st .pmain .st-steps li:nth-child(n+5):nth-last-child(-n+3){grid-column:span 6}
+}
+@media(max-width:600px){
+  .st .ph{padding-bottom:32px}.st .crumbs{margin-bottom:20px}.st .ph .lead{font-size:17px}
+  .st .ph .btn,.st .pmain .btns .btn,.st .st-sheet-f .btn{width:100%;text-align:center;justify-content:center}
+  .st .st-sec{padding:38px 0}.st .pmain h2{margin-bottom:16px}
+  .st .st-card,.st .inset,.st .prodbox,.st .pmain .prodbox+.expert{padding:22px 20px}
+  .st .st-num{gap:16px;padding-left:16px}.st .pmain .st-num b{font-size:34px}
+  .st .st-groups>div{padding:18px 20px 6px}
+  .st .st-sheet-h,.st .st-sheet-b,.st .st-sheet-f{padding-left:20px;padding-right:20px}.st .st-sheet-h h3{font-size:20px}
+  .st .st-tabs{gap:8px}.st .st-tabs>label{padding:10px 15px;font-size:15px}.st .st-pane{margin-top:8px}
+  .st .pmain ol.st-steps{display:block;margin-top:20px}
+  .st .pmain .st-steps li{padding:4px 0 22px 52px}.st .pmain .st-steps li:last-child{padding-bottom:0}
+  .st .st-steps li::after{left:18px;right:auto;top:40px;bottom:4px;border-top:0;border-left:1px solid var(--line-3)}.st .st-steps li:last-child::after{display:none}
+  .st .st-flow{grid-template-columns:1fr;gap:30px;margin-bottom:28px}
+  .st .st-flow>div+div::before{content:'↓';left:22px;top:-15px}
+}
