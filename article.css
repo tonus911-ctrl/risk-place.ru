@@ -94,6 +94,14 @@
 .st .st-steps li::after{content:'';position:absolute;left:48px;right:0;top:18px;border-top:1px solid var(--line-3)}
 .st .st-steps h3{margin:0 0 6px}.st .pmain .st-steps p{font-size:16px;line-height:1.5}
 .st .pmain .st-steps.k5 li,.st .pmain .st-steps.k6 li,.st .pmain .st-steps.k5 li:nth-child(n+5):nth-last-child(-n+3),.st .pmain .st-steps.k6 li:nth-child(n+5):nth-last-child(-n+3){grid-column:span 4}
+.st .pmain .st-steps.k7 li:nth-child(n+5){grid-column:span 4}
+.st .pmain .st-groups>div>p{font-size:16px;line-height:1.5;margin:0 0 14px}
+.st .btn.gold{background:var(--navy);border-color:var(--navy);color:#fff}
+/* воздух после схемы */
+.st .pmain .st-steps+p,.st .pmain .st-steps+.table-wrap,.st .pmain .st-groups+.table-wrap{margin-top:26px}
+/* цитата и карточки ссылок внутри раздела */
+.st .pmain blockquote{margin:20px 0;padding:2px 0 2px 22px;border:0;border-left:3px solid var(--gold);background:none;font-size:17px;line-height:1.6;color:var(--ink);font-style:normal}
+.st .st-sec .rel{padding-top:8px}
 /* годы */
 .st .st-time{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px;margin-top:24px}
 .st .st-time>div{border-top:2px solid var(--gold);padding-top:14px}
