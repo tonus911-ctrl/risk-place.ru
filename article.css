@@ -17,12 +17,12 @@
 .st .pmain b,.st .pmain strong{font-weight:600}
 .st .pmain h2{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.4vw,30px);line-height:1.25;letter-spacing:-.005em;margin:0 0 22px;padding:0;border:0}
 .st .pmain h3{font-size:18px;font-weight:600;line-height:1.4;color:var(--ink);margin:26px 0 8px}
-.st .st-sec>h3:first-of-type{margin-top:0}
+.st .st-sec>h2+h3{margin-top:0}
 .st .pmain ul,.st .pmain ol{max-width:none;margin:0 0 16px;padding:0 0 0 22px}
 .st .pmain li{margin:0 0 8px;padding-left:4px}.st .pmain ol li::marker{color:var(--navy);font-weight:600}
 .st .pmain .note,.st .pmain .small{font-size:14px;line-height:1.55;color:var(--dim);max-width:none}
 .st .btn{font-size:15px;font-weight:600}
-.st .pmain .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}.st .pmain .btns+p{margin-top:12px}
+.st .pmain .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}.st .pmain .btns+p{margin-top:12px}.st .pmain .btns+h3{margin-top:34px}
 /* разделы */
 .st .article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px}
 .st .article>*{grid-column:1/-1;min-width:0}
